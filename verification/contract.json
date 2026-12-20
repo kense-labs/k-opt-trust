@@ -1,0 +1,8 @@
+{
+  "scope": "信赖域（Trust Region）步长接受与半径自适应更新器，依据实际/预测下降比 rho 按 Nocedal-Wright 规则缩放半径。",
+  "domain": "预测下降量、实际下降量与当前半径边界共 24 组状态，验证半径始终处于 (0, max_radius]。",
+  "mutant": [
+    "    if radius <= 0.0 || max_radius < radius || pred_red <= 0.0 {",
+    "    if radius <= 0.0 || max_radius <= radius || pred_red <= 0.0 {"
+  ]
+}
