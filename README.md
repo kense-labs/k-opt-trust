@@ -1,6 +1,6 @@
 # k-opt-trust
 
-K1680 · 信赖域算法 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1680 · 信赖域算法 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 信赖域（Trust Region）步长接受与半径自适应更新器，依据实际/预测下降比 rho 按 Nocedal-Wright 规则缩放半径。
 
@@ -11,7 +11,7 @@ K1680 · 信赖域算法 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_trust;`：
 
 ```sh
-k add kense-labs/k-opt-trust --version "^0.1.0"
+k add kense-labs/k-opt-trust --version "^0.1.1"
 k lock
 k audit
 ```
