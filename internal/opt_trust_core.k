@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_trust_core;
 
 import std;
 

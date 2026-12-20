@@ -1,7 +1,7 @@
 namespace opt_trust;
 
 import std;
-import .internal.core;
+import .internal.opt_trust_core;
 
 struct TrustUpdate {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn adjust_radius(radius: f64, max_radius: f64, act_red: f64, pred_red: f64, on_b
     if rho < 0.25 {
         next_r = 0.25 * radius;
     } else if rho > 0.75 && on_boundary {
-        next_r = core::min_f(2.0 * radius, max_radius);
+        next_r = opt_trust_core::min_f(2.0 * radius, max_radius);
     }
     return TrustUpdate { ok: true, rc: 0, accepted: rho > 0.1, rho: rho, next_radius: next_r };
 }
