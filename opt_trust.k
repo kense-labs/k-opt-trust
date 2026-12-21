@@ -11,12 +11,12 @@ struct TrustUpdate {
     next_radius: f64  = 0.0,
 }
 
-fn trust_diagnostic(rc: i64) -> const u8[:] {
+inline fn trust_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid radius bounds or non-positive predicted reduction";
 }
 
-fn adjust_radius(radius: f64, max_radius: f64, act_red: f64, pred_red: f64, on_boundary: bool) -> TrustUpdate {
+inline fn adjust_radius(radius: f64, max_radius: f64, act_red: f64, pred_red: f64, on_boundary: bool) -> TrustUpdate {
     if radius <= 0.0 || max_radius < radius || pred_red <= 0.0 {
         return TrustUpdate { ok: false, rc: 1, .. };
     }
